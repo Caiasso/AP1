@@ -1,0 +1,387 @@
+@import url("https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap");
+
+:root {
+  --primary-color: #4b5043;
+  --secondary-color: #9bc4bc;
+  --accent-color: #6a7b76;
+  --light-color: #d3ffe9;
+  --text-color: #333;
+  --text-light: #fff;
+  --card-bg: #f8f8f8;
+  --shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  --border-radius: 10px;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Open Sans", sans-serif;
+}
+
+html {
+  height: 100%;
+}
+
+body {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+header {
+  height: 5rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 2rem;
+  background-color: var(--primary-color);
+  color: var(--text-light);
+}
+
+.header-title {
+  font-size: 1.8rem;
+}
+
+.container {
+  flex: 1;
+  display: flex;
+  background: radial-gradient(
+    circle at left,
+    var(--light-color),
+    var(--secondary-color)
+  );
+}
+
+.left,
+.right {
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.left {
+  width: 50%;
+  padding: 5rem;
+}
+
+.left-text h1 {
+  font-size: 3rem;
+  margin-bottom: 1rem;
+}
+
+.left-text p {
+  margin-bottom: 1.5rem;
+  line-height: 1.5;
+}
+
+.benefits {
+  display: flex;
+  flex-direction: column;
+  gap: 0.8rem;
+}
+
+.benefit-item {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.benefit-item .icon {
+  background: var(--primary-color);
+  color: var(--text-light);
+  width: 1.5rem;
+  height: 1.5rem;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+}
+
+.testimonials {
+  padding: 2.5rem 1.5rem;
+  background-color: rgba(255, 255, 255, 0.8);
+  border-radius: var(--border-radius);
+  margin-top: 2.5rem;
+  box-shadow: var(--shadow);
+}
+
+.testimonials-title {
+  text-align: center;
+  margin-bottom: 2rem;
+  color: var(--primary-color);
+  font-size: 1.6rem;
+  font-weight: 600;
+}
+
+.testimonials-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.5rem;
+}
+
+.testimonial-card {
+  background: white;
+  padding: 1.5rem;
+  border-radius: var(--border-radius);
+  box-shadow: 0 3px 6px rgba(0, 0, 0, 0.08);
+  display: flex;
+  flex-direction: column;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.testimonial-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.12);
+}
+
+.client-photo {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin-right: 12px;
+  border: 2px solid var(--secondary-color);
+}
+
+.testimonial-text {
+  flex-grow: 1;
+  font-style: italic;
+  margin-bottom: 1.2rem;
+  line-height: 1.5;
+  color: var(--text-color);
+}
+
+.testimonial-author {
+  font-weight: 600;
+  color: var(--primary-color);
+  text-align: right;
+  font-size: 0.9rem;
+}
+
+.rating {
+  color: #ffd700;
+  margin-bottom: 0.8rem;
+  font-size: 1.1rem;
+}
+
+.right {
+  width: 50%;
+  padding: 2rem 0;
+}
+
+.card {
+  width: 30rem;
+  background-color: var(--card-bg);
+  box-shadow: var(--shadow);
+  border-radius: var(--border-radius);
+}
+
+.card-header {
+  border-radius: var(--border-radius) var(--border-radius) 0 0;
+  padding: 1rem;
+  background-color: var(--primary-color);
+  text-align: center;
+}
+
+.card-header h2 {
+  font-weight: 500;
+  color: var(--text-light);
+}
+
+.card-form {
+  padding: 2rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1.2rem;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.form-group label {
+  font-weight: 600;
+  font-size: 0.9rem;
+}
+
+.form-group input,
+.form-group select {
+  padding: 0.2rem;
+  border: 1px solid #ddd;
+  border-radius: 5px;
+  font-size: 1rem;
+  transition: border 0.3s ease, box-shadow 0.3s ease;
+}
+
+.form-group input:focus,
+.form-group select:focus {
+  outline: none;
+  border-color: var(--secondary-color);
+  box-shadow: 0 0 0 2px rgba(155, 196, 188, 0.3);
+}
+
+.form-group textarea {
+  padding: 0.8rem;
+  border: 1px solid #ddd;
+  border-radius: 5px;
+  font-size: 1rem;
+  resize: vertical;
+  min-height: 80px;
+  transition: border 0.3s ease, box-shadow 0.3s ease;
+}
+
+.form-group textarea:focus {
+  outline: none;
+  border-color: var(--secondary-color);
+  box-shadow: 0 0 0 2px rgba(155, 196, 188, 0.3);
+}
+
+.submit-btn {
+  background: var(--primary-color);
+  color: var(--text-light);
+  border: none;
+  padding: 1rem;
+  border-radius: 5px;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.3s ease;
+  margin-top: 0.5rem;
+}
+
+.submit-btn:hover {
+  background: var(--accent-color);
+}
+
+.form-footer {
+  text-align: center;
+  font-size: 0.8rem;
+  color: #666;
+}
+
+.radio-options {
+  display: flex;
+  gap: 15px;
+  margin-top: 8px;
+}
+
+.radio-label {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  cursor: pointer;
+}
+
+.radio-label input[type="radio"] {
+  margin: 0;
+}
+
+.terms-checkbox {
+  margin: 1.5rem 0;
+  align-items: center;
+  gap: 0.5rem 0;
+}
+
+.terms-checkbox label {
+  display: flex;
+  align-items: center;
+  cursor: pointer;
+  font-size: 0.9rem;
+}
+
+.terms-checkbox input[type="checkbox"] {
+  margin-right: 8px;
+}
+
+.terms-checkbox a {
+  color: #4b5043;
+  text-decoration: underline;
+}
+
+.terms-checkbox a:hover {
+  color: #6a7b76;
+}
+
+footer {
+  height: 4rem;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: var(--primary-color);
+  color: var(--text-light);
+}
+
+@media (max-width: 1024px) {
+  .left {
+    padding: 3rem;
+  }
+
+  .right {
+    padding: 5rem 0;
+  }
+}
+
+@media (max-width: 768px) {
+  .container {
+    flex-direction: column;
+  }
+
+  .left,
+  .right {
+    width: 100%;
+    padding: 2rem;
+  }
+
+  .card {
+    width: 100%;
+    max-width: 30rem;
+  }
+
+  .left-text h1 {
+    font-size: 2.5rem;
+  }
+}
+
+@media (max-width: 600px) {
+  header {
+    justify-content: center;
+    gap: 5rem;
+    height: auto;
+    padding: 1rem;
+  }
+
+  .header-nav ul {
+    gap: 1rem;
+  }
+
+  .left-text h1 {
+    font-size: 2rem;
+  }
+
+  .testimonials {
+    padding: 2rem 1rem;
+    margin-top: 2rem;
+  }
+
+  .testimonials-grid {
+    grid-template-columns: 1fr;
+    gap: 1.2rem;
+  }
+
+  .testimonials-title {
+    font-size: 1.4rem;
+    margin-bottom: 1.5rem;
+  }
+}
+
+@media (max-width: 900px) {
+  .testimonials-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}

@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Lume - Cuide da sua saúde mental com profissionais especializados"
+    />
+    <meta name="Caiasso" content="Lume" />
+    <title>Lume - Saúde Mental</title>
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+
+  <body>
+    <header>
+      <h1 class="header-title">Lume.</h1>
+    </header>
+
+    <main class="container">
+      <section class="left">
+        <div class="left-text">
+          <h1>Vamos cuidar <br />da sua saúde mental</h1>
+          <p>
+            Na Lume, oferecemos acompanhamento psicológico especializado com
+            profissionais qualificados para ajudar você a encontrar equilíbrio e
+            bem-estar emocional.
+          </p>
+          <div class="benefits">
+            <div class="benefit-item">
+              <span class="icon">✓</span>
+              <span>Profissionais certificados</span>
+            </div>
+            <div class="benefit-item">
+              <span class="icon">✓</span>
+              <span>Atendimento online e presencial</span>
+            </div>
+            <div class="benefit-item">
+              <span class="icon">✓</span>
+              <span>Valores acessíveis</span>
+            </div>
+          </div>
+        </div>
+        <div class="testimonials">
+          <h2 class="testimonials-title">O que nossos pacientes dizem</h2>
+          <div class="testimonials-grid">
+            <div class="testimonial-card">
+              <img
+                src="./assets/cliente1.png"
+                alt="Ana Claudia"
+                class="client-photo"
+              />
+              <div class="rating">★★★★★</div>
+              <p class="testimonial-text">
+                "A Lume transformou minha vida. As sessões foram fundamentais
+                para eu superar minha ansiedade e encontrar paz interior."
+              </p>
+              <p class="testimonial-author">- Ana Claudia</p>
+            </div>
+
+            <div class="testimonial-card">
+              <img
+                src="./assets/cliente3.png"
+                alt="Mariana Santos"
+                class="client-photo"
+              />
+              <div class="rating">★★★★☆</div>
+              <p class="testimonial-text">
+                "Atendimento de qualidade com preço justo. Consegui conciliar as
+                consultas com minha rotina graças ao formato online."
+              </p>
+              <p class="testimonial-author">- Mariana Santos</p>
+            </div>
+
+            <div class="testimonial-card">
+              <img
+                src="./assets/cliente2.png"
+                alt="Roberto Silva"
+                class="client-photo"
+              />
+              <div class="rating">★★★★★</div>
+              <p class="testimonial-text">
+                "Profissionais incríveis e muito atenciosos. O processo todo foi
+                muito acolhedor e me senti cuidada em todos os aspectos."
+              </p>
+              <p class="testimonial-author">- Roberto Silva</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="right">
+        <div class="card">
+          <div class="card-header">
+            <h2>Agende sua consulta</h2>
+          </div>
+          <form class="card-form">
+            <div class="form-group">
+              <label for="nome">Nome completo</label>
+              <input type="text" id="nome" required />
+            </div>
+            <div class="form-group">
+              <label for="email">E-mail</label>
+              <input type="email" id="email" required />
+            </div>
+            <div class="form-group">
+              <label for="telefone">Telefone</label>
+              <input type="tel" id="telefone" required />
+            </div>
+            <div class="form-group">
+              <label for="data">Data de preferência</label>
+              <input type="date" id="data" required />
+            </div>
+            <div class="form-group">
+              <label for="sexo">Sexo</label>
+              <select id="horario" required>
+                <option value="manha">Feminino</option>
+                <option value="tarde">Masculino</option>
+                <option value="tarde">Outros</option>
+                <option value="tarde">Prefiro não informar</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="observacoes">Observações (opcional)</label>
+              <textarea
+                id="observacoes"
+                rows="3"
+                placeholder="Alguma informação adicional que considere importante..."
+              ></textarea>
+            </div>
+            <div class="form-group">
+              <label for="data">Forma de agendamento</label>
+              <div class="radio-options">
+                <label class="radio-label">
+                  <input type="radio" name="periodo" value="manha" checked />
+                  Particular
+                </label>
+                <label class="radio-label">
+                  <input type="radio" name="periodo" value="tarde" />
+                  Convênio
+                </label>
+                <label class="radio-label">
+                  <input type="radio" name="periodo" value="noite" />
+                  SUS
+                </label>
+              </div>
+            </div>
+            <div class="terms-checkbox">
+              <label>
+                <input
+                  type="checkbox"
+                  id="acceptTerms"
+                  name="acceptTerms"
+                  required
+                />
+                <span
+                  >Li e aceito os
+                  <a
+                    href="https://r.mtdv.me/articles/termos-de-uso-LUME"
+                    target="_blank"
+                    >termos de uso</a
+                  ></span
+                >
+              </label>
+              <label>
+                <input
+                  type="checkbox"
+                  id="acceptTerms"
+                  name="acceptTerms"
+                  required
+                />
+                <span>Aceito receber notificações por e-mail</span>
+              </label>
+            </div>
+            <button type="submit" class="submit-btn">
+              Solicitar agendamento
+            </button>
+            <p class="form-footer">
+              Entraremos em contato em até 24h para confirmar
+            </p>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <p>Lume Saúde Mental &copy; 2025 - Todos os direitos reservados</p>
+    </footer>
+  </body>
+</html>
